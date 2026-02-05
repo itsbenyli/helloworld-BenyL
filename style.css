@@ -1,0 +1,61 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+  color:black;
+  text-decoration:none;
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+.topright{
+  position: fixed;
+  top: 18px;
+  right: 22px;
+  font-size: 14px;
+}
+
+.box{
+  position:absolute;
+}
+
+.music img{
+  width:210px;
+}
+
+.bigtext{
+  font-size:22px;
+}
+
+.small{
+  font-size:14px;
+  margin-top:8px;
+  line-height:1.4;
+}
+
+.center{
+  width:100vw;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.dogimg{
+  width:80vw;
+  max-width:720px;
+}
+
+.tenniswrap{
+  display:flex;
+  gap:24px;
+}
+
+.tenniswrap img{
+  width:320px;
+  max-width:42vw;
+}
